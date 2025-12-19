@@ -1,0 +1,93 @@
+@media (max-width: 992px) {
+    .review-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 425px) {
+    .review-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-header h2 {
+        font-size: 20px;
+    }
+
+    .reviews-header .small-text {
+        font-size: 16px;
+    }
+
+    .card-content h3 {
+        font-size: 16px;
+    }
+
+    .card-content p {
+        font-size: 14px;
+    }
+
+    .user {
+        font-size: 14px;
+    }
+
+
+
+}
+
+
+
+
+@media (max-width: 992px) {
+    .product-card {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        aspect-ratio: 16 / 9;
+    }
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 425px) {
+    .product-content {
+        padding: 10px 0 0 0;
+    }
+
+    .product-content h1,
+    .product-content h3 {
+        font-size: 12px;
+    }
+
+    .desc,
+    .highlights li {
+        font-size: 10px;
+    }
+
+    .shop-btn {
+        font-size: 12px;
+        height: 20px;
+        padding: unset;
+    }
+}
+
+
+@media (max-width: 992px) {
+    .gem-card {
+        grid-template-columns: 1fr;
+    }
+
+    .gem-image {
+        height: 260px;
+    }
+
+    .gem-content {
+        text-align: center;
+        padding: 40px 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gem-image {
+        height: 200px;
+    }
+}
